@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    color: #5D5D7D;
+
+}
+
+header{
+    font-size: 28px;
+    line-height: 28px;
+    cursor: pointer;
+    display: inline-block;
+    margin: 24px 57px 0 57px;
+}
+
+a{
+    margin-left:41px;
+}
+
+a:hover {
+    opacity:0.4;
+}
+
+
+h1{
+    font-size: 70px;
+    line-height: 80px;
+    width: 368px;
+    margin-top: 381px;
+}
+
+p{
+    font-size: 28px;
+    line-height: 48px;
+    width: 540px;
+    opacity: 0.6;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+button{
+    font-size: 24px;
+    line-height: 24px;
+    color: #ffffff;
+    background: #9499EA;
+    box-shadow: 0px 10px 24px 0px #9499EA19;
+    border: none;
+    width: 269px;
+    height: 62px;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+button:hover{
+    opacity: 0.6;
+}
+
+button:active{
+    opacity: 0.3;
+}
+
+.texto{
+    margin-left: 136px;
+}
+
+.image-logo{
+    display: inline-block;
+    width: 456px;
+    height: 562px;
+    position: relative;
+    top: 150px;
+    right: 132px;
+
+}
+
+.box-left{
+    display: inline-block;
+    width: 55%;
+    height: 100vh;
+    margin-left: 136px;
+}
+
+.box-right{
+    display: inline-block;
+    width: 45%;
+    height: 100vh;
+    background-color: rgba(93,93,125,0.16);
+    position:absolute;
+
+}
+
+@media screen and (max-width: 1200px)  {
+
+.box-left{
+    display: block;
+    height: 50%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 47px;
+}
+
+.box-right{
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 46px 52px;
+}
+
+header{
+    display: none;
+}
+
+.image-logo{
+    position: static;
+    max-width: 90%;
+    height: auto;
+}
+
+h1{
+    text-align: center;
+    font-size: 36px;
+    line-height: 52px;
+    width: 268px;
+    margin: 58px auto 0px auto;
+}
+
+p{
+    font-size: 14px;
+    line-height: 24px;
+    width: 296px;
+    text-align: center;
+    margin: 15px auto;
+}
+
+button{
+    margin: 0 auto;
+    display: block;
+}
+
+}
